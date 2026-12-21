@@ -1,7 +1,6 @@
 name: Task
 description: Planned work that is not a bug or a feature
 type: Task
-labels: ["needs-triage", "priority/low"]
 body:
   - type: textarea
     id: what

@@ -1,7 +1,7 @@
 name: Feature
 description: Suggest a new capability or improvement
 type: Feature
-labels: ["enhancement", "needs-triage", "priority/low"]
+labels: ["enhancement"]
 body:
   - type: textarea
     id: what

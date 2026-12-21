@@ -1,7 +1,7 @@
 name: Bug
 description: Something is broken or behaves differently from what you expected
 type: Bug
-labels: ["bug", "needs-triage", "priority/low", "source/team"]
+labels: ["bug"]
 body:
   - type: textarea
     id: what-happened
