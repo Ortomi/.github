@@ -1,0 +1,48 @@
+name: Bug
+description: Something is broken or behaves differently from what you expected
+type: Bug
+labels: ["bug", "needs-triage", "priority/low", "source/team"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: firmware-version
+    attributes:
+      label: Umi firmware version
+      placeholder: e.g. 1.2.3
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - firmware
+        - website
+        - flashing
+        - others
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images or videos in here.

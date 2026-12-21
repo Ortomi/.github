@@ -1,0 +1,26 @@
+name: Task
+description: Planned work that is not a bug or a feature
+type: Task
+labels: ["needs-triage", "priority/low"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to be done?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - firmware
+        - website
+        - flashing
+        - others
+    validations:
+      required: true
